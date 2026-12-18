@@ -20,4 +20,5 @@ A responsive, modern personal CV and portfolio website showcasing my journey as 
 ## 📂 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
+https://github.com/GTDanev25/CV-website.git
+
