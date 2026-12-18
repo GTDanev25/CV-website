@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Georgi Danev – Aspiring Web Developer</title>
+<meta name="claude:search" content="Personal portfolio and CV website for Georgi Danev, a 15-year-old programming student in Burgas, Bulgaria. It shows his projects, skills in C++, HTML and CSS, certificates and contact details. The hero is a code card written like a C++ struct. Also known as a developer portfolio or online résumé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top">Georgi Danev</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme" id="themeToggle" type="button" aria-label="Switch color theme">Dark mode</button>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1>Georgi<span>Danev</span></h1>
+      <p>I’m a 15-year-old programming student in Burgas who builds games and websites, and I’m looking for new projects to work on.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="code" aria-label="Georgi's details written as C++ code">
+      <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre><span class="c">// georgi.cpp</span>
+<span class="k">struct</span> Developer {
+  <span class="k">string</span> name   = <span class="s">"Georgi Danev"</span>;
+  <span class="k">int</span>    age    = <span class="s">15</span>;
+  <span class="k">string</span> city   = <span class="s">"Burgas"</span>;
+  <span class="k">string</span> school = <span class="s">"PGKPI"</span>;
+  <span class="k">string</span> role   = <span class="s">"Scrum Master"</span>;
+  <span class="k">bool</span>   open   = <span class="s">true</span>;
+};</pre>
+    </div>
+  </header>
+
+  <div class="facts">
+    <div><b>2</b>certificates</div>
+    <div><b>2</b>school game projects</div>
+    <div><b>1</b>city project in progress</div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="aboutgrid">
+    <figure class="photo"><img src="images/portrait.jpg" alt="Portrait of Georgi Danev"></figure>
+    <div>
+    <p class="about">I’m a 9th-grade student at the Vocational High School of Computer Programming and Innovation (PGKPI) in Burgas. I like trying many kinds of projects instead of sticking to one area. I’ve built games in C++, HTML and CSS, led a student team as Scrum Master, and I’m now working on a project with the Municipality and the International Youth Center in Burgas. I’m open to freelance work and project collaborations, and I accept payments through Revolut.</p>
+    </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects and leadership</h2>
+    <div class="job">
+      <div class="when">Current<br><span class="badge">In progress</span></div>
+      <div>
+        <h3>Project Developer</h3>
+        <p class="org">Municipality of Burgas and International Youth Center, Burgas</p>
+        <ul>
+          <li>I’m building a project together with the local Municipality and the International Youth Center in Burgas.</li>
+          <li>I use programming, web design and organizing skills to make practical tools for youth and community initiatives.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">9th grade</div>
+      <div>
+        <h3>Scrum Master and Team Leader</h3>
+        <p class="org">School game projects, PGKPI Burgas</p>
+        <ul>
+          <li>I led a student team that made two games: one in C++ and one web game in HTML and CSS.</li>
+          <li>I ran the Agile and Scrum process: sprint planning, assigning tasks, tracking progress and clearing blockers from idea to final presentation.</li>
+          <li>I also worked on game logic, layout, styling and documentation using C++, HTML, CSS and Microsoft Word.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol></svg>
+    <div class="gallery">
+      <figure class="shot"><img src="images/game-sleigh-one.jpg" alt="Game screenshot: Dispatcher Sleigh One" loading="lazy"><figcaption>Game screenshot: Dispatcher Sleigh One</figcaption></figure>
+      <figure class="shot"><img src="images/web-puzzle-game.jpg" alt="Web puzzle game concept (illustration)" loading="lazy"><figcaption>Web puzzle game concept (illustration)</figcaption></figure>
+      <figure class="shot"><img src="images/sports-club-website.jpg" alt="Sports club website concept (illustration)" loading="lazy"><figcaption>Sports club website concept (illustration)</figcaption></figure>
+      <figure class="shot"><img src="images/scrum-board.jpg" alt="Scrum board (illustration)" loading="lazy"><figcaption>Scrum board (illustration)</figcaption></figure>
+      <figure class="shot"><img src="images/school-code-event.jpg" alt="School code event (illustration)" loading="lazy"><figcaption>School code event (illustration)</figcaption></figure>
+      <figure class="shot"><img src="images/web-design-concept.jpg" alt="Web design concept (illustration)" loading="lazy"><figcaption>Web design concept (illustration)</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and certificates</h2>
+    <div class="grid">
+      <div class="box">
+        <h3>Programming and web</h3>
+        <div class="chips"><span class="chip">C++</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+      </div>
+      <div class="box">
+        <h3>Office</h3>
+        <div class="chips"><span class="chip">Microsoft Word</span></div>
+      </div>
+      <div class="box">
+        <h3>Project management</h3>
+        <div class="chips"><span class="chip">Scrum</span><span class="chip">Agile teamwork</span><span class="chip">Team leadership</span></div>
+      </div>
+      <div class="box">
+        <h3>Certificates</h3>
+        <div class="chips"><span class="chip">HTML and CSS</span><span class="chip">Microsoft Word</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="certs">
+<figure class="certcard"><img class="certimg" src="images/certificate-html-css.jpg" alt="IT Specialist certificate in HTML and CSS awarded to Georgi Todorov Danev on June 18, 2026"><h3>HTML and CSS</h3><p>IT Specialist certification by Certiport, June 18, 2026</p></figure>
+<figure class="certcard"><img class="certimg" src="images/certificate-word.jpg" alt="Certiport exam score report for Microsoft Word (Office 2019): score 930, pass"><h3>Microsoft Word (Office 2019)</h3><p>Certiport exam, score 930 out of 1000, February 19, 2026</p></figure>
+</div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <h3>9th grade, Computer Programming and Innovation</h3>
+      <p>Vocational High School of Computer Programming and Innovation (PGKPI), Burgas, Bulgaria</p>
+      <p>Current</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let’s work together</h2>
+    <p class="contact">I’m open to freelance work and team projects. Email me at <a href="mailto:danevgeorgi874@gmail.com">danevgeorgi874@gmail.com</a>.</p>
+    <p class="contact">Based in Burgas, Bulgaria. Payments via Revolut.</p>
+  </section>
+
+  <footer>© <span id="year">2026</span> Georgi Danev</footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
